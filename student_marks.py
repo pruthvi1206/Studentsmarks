@@ -34,3 +34,21 @@ print("Total Marks:", total)
 percentage = (total / 300) * 100
 
 print("Percentage:", percentage, "%")
+
+# Check subject-wise Pass or Fail
+print("\n========== SUBJECT RESULTS ==========")
+
+if subject1 >= 35:
+    print("Subject 1: PASS")
+else:
+    print("Subject 1: FAIL")
+
+if subject2 >= 35:
+    print("Subject 2: PASS")
+else:
+    print("Subject 2: FAIL")
+
+if subject3 >= 35:
+    print("Subject 3: PASS")
+else:
+    print("Subject 3: FAIL")
