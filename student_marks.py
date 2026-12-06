@@ -52,3 +52,11 @@ if subject3 >= 35:
     print("Subject 3: PASS")
 else:
     print("Subject 3: FAIL")
+
+    # Display overall result
+print("\n========== OVERALL RESULT ==========")
+
+if subject1 >= 35 and subject2 >= 35 and subject3 >= 35:
+    print("Overall Result: PASS")
+else:
+    print("Overall Result: FAIL")
