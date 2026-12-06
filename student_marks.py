@@ -27,3 +27,6 @@ print("Subject 2:", subject2)
 print("Subject 3:", subject3)
 
 print("====================================")
+total = subject1 + subject2 + subject3
+
+print("Total Marks:", total)
