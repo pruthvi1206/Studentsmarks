@@ -30,3 +30,7 @@ print("====================================")
 total = subject1 + subject2 + subject3
 
 print("Total Marks:", total)
+# Calculate percentage
+percentage = (total / 300) * 100
+
+print("Percentage:", percentage, "%")
